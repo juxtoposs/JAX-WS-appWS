@@ -1,4 +1,4 @@
-# 🏗️ Project and Task Management App
+# 🏗️ Project
 
 ## 📌 How to set up
 
